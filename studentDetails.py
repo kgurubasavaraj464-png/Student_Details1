@@ -18,8 +18,8 @@ if __name__ == "__main__":
     student = student_details(name, usn, college, city, email)
 
     print("Student Details")
-    print("Name:", student["name"])
-    print("USN:", student["usn"])
-    print("College:", student["college"])
-    print("City:", student["city"])
-    print("Email ID:", student["email"])
+    print("Name:", name)
+    print("USN:", usn)
+    print("College:", college)
+    print("City:", city)
+    print("Email ID:", email)
